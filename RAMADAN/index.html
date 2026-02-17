@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>رزنامة رمضان 2026 التفاعلية 🌙</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="mode-toggle">
+        <button id="lightMode" class="mode-btn active">☀️</button>
+        <button id="darkMode" class="mode-btn">🌙</button>
+    </div>
+    
+    <header>
+        <h1>🌙 رزنامة رمضان 2026 الشامية</h1>
+        
+        <div class="location-selector">
+            <div class="country-grid" id="countryGrid"></div>
+            <div class="governorate-grid" id="governorateGrid"></div>
+            <button class="update-btn" onclick="loadPrayerTimes()">
+                🔄 تحديث الأوقات
+            </button>
+        </div>
+    </header>
+    
+    <main id="calendar"></main>
+    
+    <div id="countdown" class="countdown">
+        <h2 id="currentDay"></h2>
+        <div id="timer">جاري التحميل...</div>
+        <div class="time-label" id="timeLabel"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

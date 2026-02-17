@@ -1,0 +1,48 @@
+{
+  "ramadanStart": "2026-02-19",
+  "days": 30,
+  "countries": {
+    "سوريا": {
+      "flag": "🇸🇾",
+      "governorates": {
+        "دمشق": {"city": "Damascus", "lat": 33.5138, "lng": 36.2765},
+        "حلب": {"city": "Aleppo", "lat": 36.2021, "lng": 37.1343},
+        "حمص": {"city": "Homs", "lat": 34.7324, "lng": 36.7141},
+        "حماة": {"city": "Hamah", "lat": 35.1318, "lng": 36.7578},
+        "اللاذقية": {"city": "Latakia", "lat": 35.5317, "lng": 35.7901},
+        "دير الزور": {"city": "Deir ez-Zor", "lat": 35.3355, "lng": 40.1409},
+        "إدلب": {"city": "Idlib", "lat": 35.9305, "lng": 36.6335},
+        "درعا": {"city": "Daraa", "lat": 32.6175, "lng": 36.0973},
+        "السويداء": {"city": "As-Suwayda", "lat": 32.7109, "lng": 36.5706},
+        "طرطوس": {"city": "Tartus", "lat": 34.8983, "lng": 35.8965},
+        "القامشلي": {"city": "Al Qamishli", "lat": 37.0524, "lng": 41.2217},
+        "الحسكة": {"city": "Al Hasakah", "lat": 36.5505, "lng": 40.7453},
+        "الرقة": {"city": "Ar Raqqah", "lat": 35.9505, "lng": 39.0099}
+      }
+    },
+    "لبنان": {
+      "flag": "🇱🇧",
+      "governorates": {
+        "بيروت": {"city": "Beirut", "lat": 33.8938, "lng": 35.5018},
+        "صيدا": {"city": "Sidon", "lat": 33.5579, "lng": 35.3716},
+        "طرابلس": {"city": "Tripoli", "lat": 34.4373, "lng": 35.8365},
+        "البقاع": {"city": "Zahlé", "lat": 33.8469, "lng": 35.9039}
+      }
+    },
+    "تركيا": {
+      "flag": "🇹🇷",
+      "governorates": {
+        "اسطنبول": {"city": "Istanbul", "lat": 41.0082, "lng": 28.9784},
+        "أنقرة": {"city": "Ankara", "lat": 39.9334, "lng": 32.8597},
+        "إزمير": {"city": "Izmir", "lat": 38.4192, "lng": 27.1287}
+      }
+    },
+    "الكونغو الديمقراطية": {
+      "flag": "🇨🇩",
+      "governorates": {
+        "كينشاسا": {"city": "Kinshasa", "lat": -4.4419, "lng": 15.2663},
+        "لوبومباشي": {"city": "Lubumbashi", "lat": -11.6637, "lng": 27.4796}
+      }
+    }
+  }
+}
